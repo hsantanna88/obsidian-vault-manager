@@ -44,7 +44,7 @@ On first run, it walks you through a setup: discovers your vault structure, asks
 ### Option A: Clone the repo
 
 ```bash
-git clone https://github.com/hsantanna88/obsidian-vault-manager.git ~/.claude/skills/obsidian-vault-manager
+git clone https://github.com/hugosantanna/obsidian-vault-manager.git ~/.claude/skills/obsidian-vault-manager
 ```
 
 ### Option B: Manual
